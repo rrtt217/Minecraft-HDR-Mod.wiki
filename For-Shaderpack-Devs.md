@@ -133,17 +133,13 @@ vec3 main() {
    color = Sharpening(color, texcoord);
    //and whatever else maintaining Peak Brightness.
 
-   //ExpectedOutput: (optional) Decode to linear.
-   color = WhateverGammaDecode(color);
+   //ExpectedOutput: (If Needed)
+   color = WhateverGammaDecode(color); //Gamma decode to linear.
+   color = WhateverToBT709(color); //Color space conversion to BT709.
 
-   //ExpectedOutput: (optional) to BT709 color space.
-   color = WhateverToBT709(color);
-
-   //ExpectedOutput: (REQUIRED) UI Scaling 
-   color *= HdrGamePaperWhiteBrightness / HdrUIBrightness;
-
-   //ExpectedOutput: (REQUIRED) sRGB Encode Safe (maintains Wide Color Gamut)
-   color = sRGB_EncodeSafe(color);
+   //ExpectedOutput: (REQUIRED) 
+   color *= HdrGamePaperWhiteBrightness / HdrUIBrightness; //UI Scaling (will be inverted by BEFORE_BLIT)
+   color = sRGB_EncodeSafe(color); //sRGB Encode Safe (maintains Wide Color Gamut)
 
    //output
    gl_FragColor.rgb = color;
