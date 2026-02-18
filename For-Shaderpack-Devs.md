@@ -27,7 +27,7 @@
 - `HdrGamePeakBrightness` 
   - Game/Scene Peak Brightness (nits): What the monitor is capable of outputting.
 - `HdrGamePaperWhiteBrightness` 
-  - Game/Scene Paper White Brightness (nits): Think of it as the new "1" value of SDR. All above is HDR.
+  - Game/Scene Paper White Brightness (nits): Think of it as the "1" value from SDR, but now in nits for HDR. All above is HDR, and lots of math revolves around this.
 - `HdrGameMinimumBrightness`
   - Game/Scene Minimum Brightness (nits): The lowest the monitor can output. 
   - (Probably won't be used.)
