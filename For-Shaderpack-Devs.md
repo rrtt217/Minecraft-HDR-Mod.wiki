@@ -1,5 +1,5 @@
 # Shaderpack Developement
-- The following is all that is this mod expects from a shaderpack.
+- The following is everything this mod expects from a shaderpack.
 
 ***
 
