@@ -75,7 +75,9 @@ vec3 ToneMap(vec3 color) {
   float shoulder = HDRTONEMAP_SHOULDERSTART / HdrGamePaperWhiteBrightness; //HDRTONEMAP_SHOULDERSTART (nits): When should linear section end, and shoulder start? (default: 36 nits, which is 0.18 midgray @ 203 nits paper)
   float white_clip = HDRTONEMAP_WHITECLIP / HdrGamePaperWhiteBrightness; //HDRTONEMAP_WHITECLIP (nits): The maximum brightness expected from linear color. Reduce = white clip. (default: 10000 nits, but is dependent on your PBR pipeline.)
 
-  color = ReinhardPiecewiseExtended(color, white_clip, peak, shoulder);
+  //color = Reinhard(color, peak); //simplest variant
+  //color = ReinhardExtended(color, white_clip, peak); //white clip variant
+  color = ReinhardPiecewiseExtended(color, white_clip, peak, shoulder); //customizable shoulder variant
 
   return color;
 }
