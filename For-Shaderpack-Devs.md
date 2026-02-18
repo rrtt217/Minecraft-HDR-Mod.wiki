@@ -28,7 +28,7 @@
   uniform float HdrGameMinimumBrightness; 
   uniform float HdrUIBrightness;
 #else
-  //fallback sliders or something
+  //error, or fallback sliders idk
 #endif
 ```
 
