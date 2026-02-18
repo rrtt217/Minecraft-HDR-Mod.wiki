@@ -57,6 +57,9 @@ vec3 Reinhard(vec3 x, float peak) {
 vec3 ReinhardExtended(vec3 x, float white_max, float peak) {
   return Reinhard(x, peak) * (1. + (peak * x) / (white_max * white_max));
 }
+float ComputeReinhardExtendableScale(float w, float p, float m, float x, float y) {
+  return p * (w * w * y - (p * x * x)) / (w * w * x * (p - y));
+}
 vec3 ReinhardPiecewiseExtended(vec3 x, float white_max, float x_max, float shoulder)
 {
    const float x_min = 0.f; //(perhaps HdrGameMinimumBrightness can go here, but whatever...)
