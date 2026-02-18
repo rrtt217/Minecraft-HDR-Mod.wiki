@@ -95,13 +95,13 @@ vec3 ToneMap(vec3 color) {
 ***
 
 ## 4. UI Scaling & Expected Output
-- For performance and pipeline complications, you have to handle UI Brightness scaling. 
-  - It's dead easy.
-
 ### Expected Output
 - To match UI, please encode color to the following.
   - Transfer: sRGB Gamma Encode (Safe/Mirrored)
   - Color Space: sRGB Primaries (aka BT709)
+
+- For performance and pipeline complications, you have to handle UI Brightness scaling. 
+  - It's dead easy. Do this before right before final sRGB gamma encode: `color *= HdrGamePaperWhiteBrightness / HdrUIBrightness;`
 
 ### Example final.fsh
 ```glsl
