@@ -91,8 +91,7 @@ vec3 ToneMap(vec3 color) {
   - (The only one good after is Sharpening.)
 
 - LUTs
-  - Hopefully not (it's horror for HDR modding lol).
-  - Since HDR Brightness Peak is variable, it's hard to scale color for LUT input/output maintaining Peak.
+  - Hopefully not since HDR Brightness Peak is variable, it's hard to scale color for LUT input/output maintaining Peak.
 
 ***
 
