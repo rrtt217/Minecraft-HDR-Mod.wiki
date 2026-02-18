@@ -1,4 +1,3 @@
-# Shaderpack Developement
 **The following is everything this mod expects from a shaderpack.**
 
 (Photon modded)
