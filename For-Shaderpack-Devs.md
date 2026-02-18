@@ -1,10 +1,25 @@
 # Shaderpack Developement
-- The following is everything this mod expects from a shaderpack.
+**The following is everything this mod expects from a shaderpack.**
+
+(Photon modded)
+[![hdrpic_(1).png](https://i.postimg.cc/fRMXjbQb/hdrpic_(1).png)](https://postimg.cc/xcFc9nCr)
 
 ***
 
-## 0. 16-bit Float
+## 0a. 16-bit Float
 - Your final color texture must be upgraded from 8-bit unorm to 16-bit float.
+
+***
+
+## 0b. SDR / HDR Branching
+```
+#if defined(HDR_MOD_INSTALLED) && defined(HDR_ENABLED)
+   //HDR code
+#else
+   //SDR code
+#endif 
+```
+- (`HDR_MOD_INSTALLED` is probably not needed.)
 
 ***
 
@@ -19,7 +34,7 @@
   - (Probably won't be used.)
 - `HdrUIBrightness` 
   - UI Brightness (nits): The peak of UI. 
-  - (See section below, it's not hard to use.)
+  - (See [UI Scaling & Expected Output](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/For-Shaderpack-Devs#4-ui-scaling--expected-output))
 
 ```glsl
 #if defined(HDR_MOD_INSTALLED) && defined(HDR_ENABLED)
@@ -27,15 +42,13 @@
   uniform float HdrGamePaperWhiteBrightness;
   uniform float HdrGameMinimumBrightness; 
   uniform float HdrUIBrightness;
-#else
-  //error, or fallback sliders idk
 #endif
 ```
 
 ***
 
 ## 2. HDR Tone Mapping
-- Instead of SDR tone mapping up to one, you have to do HDR tone mapping up to Game Peak Brightness.
+- Instead of SDR tone mapping up to one, you have to do HDR tone mapping up to Peak Brightness.
 ### Ex: Per-Channel [Reinhard Piecewise Extended](https://github.com/clshortfuse/renodx/blob/main/src/shaders/tonemap/reinhard.hlsl)
 ```glsl
 //UTILS:
@@ -57,7 +70,7 @@ vec3 ReinhardPiecewiseExtended(vec3 x, float white_max, float x_max, float shoul
 //ENTRY:
 vec3 ToneMap(vec3 color) {
   float peak = HdrGamePeakBrightness / HdrGamePaperWhiteBrightness;
-  float shoulder = HDRTONEMAP_SHOULDERSTART / HdrGamePaperWhiteBrightness; //HDRTONEMAP_SHOULDERSTART (nits): When should linear section end, and rolloff start? (default: 36 nits, which is 0.18 midgray @ 203 nits paper)
+  float shoulder = HDRTONEMAP_SHOULDERSTART / HdrGamePaperWhiteBrightness; //HDRTONEMAP_SHOULDERSTART (nits): When should linear section end, and shoulder start? (default: 36 nits, which is 0.18 midgray @ 203 nits paper)
   float white_clip = HDRTONEMAP_WHITECLIP / HdrGamePaperWhiteBrightness; //HDRTONEMAP_WHITECLIP (nits): The maximum brightness expected from linear color. Reduce = white clip. (default: 10000 nits, but is dependent on your PBR pipeline.)
 
   color = ReinhardPiecewiseExtended(color, white_clip, peak, shoulder);
