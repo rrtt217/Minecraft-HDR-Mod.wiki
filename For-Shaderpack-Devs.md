@@ -48,7 +48,7 @@
 ***
 
 ## 2. HDR Tone Mapping
-- Instead of SDR tone mapping up to one, you have to do HDR tone mapping up to Peak Brightness.
+- Instead of SDR tone mapping down to 1, you have to do HDR tone mapping down to Peak Brightness.
 ### Ex: Per-Channel [Reinhard Piecewise Extended](https://github.com/clshortfuse/renodx/blob/main/src/shaders/tonemap/reinhard.hlsl)
 ```glsl
 //UTILS:
