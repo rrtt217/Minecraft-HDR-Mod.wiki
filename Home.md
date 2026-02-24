@@ -1,5 +1,16 @@
-# Important Pages
+# For Shader Pack Devs
+Contains what is expected from an HDR shaderpack for this mod.
 - [For Shaderpack Devs](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/For-Shaderpack-Devs)
 - [光影开发者适配指南](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/%E5%85%89%E5%BD%B1%E5%BC%80%E5%8F%91%E8%80%85%E9%80%82%E9%85%8D%E6%8C%87%E5%8D%97)
-# Gallary
-- TODO
+# Gallery
+- From adap @ 1000nits
+### photon
+[![photon_hdr_(Custom).png](https://i.postimg.cc/Yqw42JcG/photon_hdr_(Custom).png)](https://postimg.cc/s1wfwHgs)
+### rethinking_voxels
+[![rethinking_voxels_hdr_(Custom).png](https://i.postimg.cc/FsQfF2tJ/rethinking_voxels_hdr_(Custom).png)](https://postimg.cc/XXQNQ1YV)
+### BSL
+[![BSL_hdr_(Custom).png](https://i.postimg.cc/02q65Lgm/BSL_hdr_(Custom).png)](https://postimg.cc/0rc5cXy2)
+### eclipse
+[![eclipse_hdr_(Custom).png](https://i.postimg.cc/hPqJ4HFX/eclipse_hdr_(Custom).png)](https://postimg.cc/V5DsDZkw)
+### shrimple
+[![shrimple_hdr_(Custom).png](https://i.postimg.cc/wTdtxSKt/shrimple_hdr_(Custom).png)](https://postimg.cc/qgjBjDv0)
