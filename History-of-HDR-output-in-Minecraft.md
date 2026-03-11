@@ -1,8 +1,24 @@
-# The Beginning
-When we are talking about HDR in Minecraft, what are we actually refer to? The HDR Rendering is already possible ever since [Optifine#682](https://github.com/sp614x/optifine/issues/682); what we are lack of is _HDR Display_, aka. the ability to pass 
+# I. The Beginning
+## 1. Definition and Development of HDR Output
+When we are talking about HDR in Minecraft, what are we actually refer to? The HDR Rendering is already possible ever since [Optifine#682](https://github.com/sp614x/optifine/issues/682); what we are lack of is _HDR Output_.
 
+Of course, HDR Output is still not well-defined; but in this article I'll break it into several parts:
+- Hardware: A Screen/Display with high dynamic range
+    - High physical contrast (~1:10000)
+    - Relatively high peak brightness (usually > 400 nit)
+    - High native bit depth (>=10 bits)
+- Software: System color management and high bit presentation
+    - Color management API, in which you can (at least) get physical display properties and get/set the color properties (primaries/transfer function) of your window/surface
+    - High bit depth (backbuffer) pixel format(like RGBA16F/R10G10B10A2) support
 
-When [Ptilopsis](https://github.com/Ptilopsis01) sent [a seemly random feature request](https://github.com/IrisShaders/Iris/issues/2282) about the possibility of HDR output in Minecraft, we might think that it would soon be stale and forgotten just like [Optifine#3166](https://github.com/sp614x/optifine/issues/3166) or other similiar issues. People were told again and again that OpenGL which Minecraft uses is not capable of output in HDR and HDR output would only be possible if Mojang decided to move to Vulkan or DirectX, which have easy built-in HDR output related API. 
+From 2017 to 2024 we gradually got HDR output support in both software and hardware: Windows/MacOS/Linux began to provide color management APIs; decent HDR displays begin to spread and gradually became generally accessible since OLED appeared or a bit earlier; newer Graphics APIs like DirectX and Vulkan even began to provide full-chain HDR within themselves.
+## 2. The Limitation of Minecraft
+Meanwhile, Minecraft (Java Edition) was still a game with so many old technology and stuck in OpenGL; HDR Rendering is never a thing in vanilla Minecraft Java, so HDR output was also never implemented. Even though Optifine and later Iris shaderpacks often used HDR Rendering, there was never a proper way to do HDR output pure in OpenGL at least on Windows, so the motivation to implement HDR output is almost zero.
+
+## 3. The actual beginning
+So when [Ptilopsis](https://github.com/Ptilopsis01) sent [a seemly random feature request](https://github.com/IrisShaders/Iris/issues/2282) about the possibility of HDR output in Minecraft, we might think that it would soon be stale and forgotten just like [Optifine#3166](https://github.com/sp614x/optifine/issues/3166) or other similiar issues. People were told again and again that OpenGL which Minecraft uses is not capable of output in HDR and HDR output would only be possible if Mojang decided to move to Vulkan or DirectX, which have easy built-in HDR output related API. And the issue was actually soon closed as not planned, but 2024 was not 2019. The HDR Modding community was already formed and grew day by day; Linux color management protocol was already on the way, while Windows and MacOS had already providing HDR APIs for years. Maybe we were only a step from HDR output in Minecraft.
+
+Soon [IMS212](https://github.com/IMS212), one of the main developer of Iris, took up the idea again and tried for a while, with [Iris HDR 1](https://github.com/IrisShaders/Iris/commits/HDR), [Iris HDR 2](https://github.com/IrisShaders/Iris/commits/hdr2), and [GLFW 1](https://github.com/IMS212/glfw/commits/hdr), [GLFW 2](https://github.com/IMS212/glfw/commits/hdrWindows).
 # Two Paths
 ## Modified GLFW and Tev
 ## SpecialK and RenoDX
