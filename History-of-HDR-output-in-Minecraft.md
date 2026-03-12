@@ -1,4 +1,3 @@
-# I. The Beginning
 ## 1. Definition and Development of HDR Output
 When we are talking about HDR in Minecraft, what are we actually refer to? The HDR Rendering is already possible ever since [Optifine#682](https://github.com/sp614x/optifine/issues/682); what we are lack of is _HDR Output_.
 
@@ -21,8 +20,10 @@ So when [Ptilopsis](https://github.com/Ptilopsis01) sent [a seemly random featur
 Soon [IMS212](https://github.com/IMS212), one of the main developer of Iris, took up the idea again and tried for a while, with [Iris HDR 1](https://github.com/IrisShaders/Iris/commits/HDR), [Iris HDR 2](https://github.com/IrisShaders/Iris/commits/hdr2), and [GLFW 1](https://github.com/IMS212/glfw/commits/hdr), [GLFW 2](https://github.com/IMS212/glfw/commits/hdrWindows), but do not get much progress on Windows HDR output.
 
 That's when [audaki](https://github.com/audaki) and [AnotherCommander](https://github.com/AnotherCommander) went in the discussion. They provided an idea to use RGBA16F buffer so that Windows automatically applies scRGB linear and we would get HDR support in just OpenGL (Whether we were actually still relying on internal DXGI seemed unclear but at least it seems simple). And [rhjdvsgsgks](https://github.com/rhjdvsgsgks) also tried that HDR branch on some existing shaders. Their idea were great; however IMS212 soon gave up the HDR plan, and the issue remained stale for a moment.
-# Two Paths
-## Modified GLFW and Tev
+
+I came across that issue at about February 2025 when I switched from debian 12 bookworm to trixie (now 13) and got HDR support on KDE. I knew literally nothing about HDR and Minecraft shader coding then, and just followed rhjdvsgsgks's way to get HDR output in Minecraft. I did not use Iris HDR fork, because it has already outdated. Soon I found out that the UI was cooked because their sRGB color values were misinterpeted as PQ, and tried and failed to vibe code a mod to correct UI. Later I switched to vanilla core shader, and that worked, though vanilla terrain was still broken.
+## 4. Modified GLFW and Tev
+[tev](https://github.com/Tom94/tev) is a powerful HDR image viewer which also use GLFW as its backend(indirectly, by nanogui). 
 ## SpecialK and RenoDX
 # When All Things Went Together
 
