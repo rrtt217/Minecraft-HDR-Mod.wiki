@@ -23,8 +23,12 @@ That's when [audaki](https://github.com/audaki) and [AnotherCommander](https://g
 
 I came across that issue at about February 2025 when I switched from debian 12 bookworm to trixie (now 13) and got HDR support on KDE. I knew literally nothing about HDR and Minecraft shader coding then, and just followed rhjdvsgsgks's way to get HDR output in Minecraft. I did not use Iris HDR fork, because it has already outdated. Soon I found out that the UI was cooked because their sRGB color values were misinterpeted as PQ, and tried and failed to vibe code a mod to correct UI. Later I switched to vanilla core shader, and that worked, though vanilla terrain was still broken.
 ## 4. Modified GLFW and Tev
-[tev](https://github.com/Tom94/tev) is a powerful HDR image viewer which also use GLFW as its backend(indirectly, by nanogui). 
-## SpecialK and RenoDX
+[tev](https://github.com/Tom94/tev) is a powerful HDR image viewer which also use GLFW as its backend (indirectly, by nanogui). Previously it already supported Mac EDR by running on a Metal layer, but when Linux was getting a verbose color management protocol this support seemed too limited, hence there's [Tev#312](https://github.com/Tom94/tev/issues/312). Soon someone tried IMS212's GLFW fork and it seemed to work, then Tom94 made the support more complete by switching to Wayland official color-management-v1 protocol instead of previous frog-color-manangement, combined Windows RGBA16F HDR output and Linux Wayland color-manangement, and provided a more user-friendly and clean GLFW color management APIs.
+
+rhjdvsgsgks and Lassebq later came back to the Iris issue, and Lassebq once wrongly used tev's GLFW fork. It wouldn't work, since color management support wouldn't be supported if not enabled explicitly in that fork.
+
+## 6. SpecialK and RenoDX
+Let's leave GLFW things and take a look at RenoDX and HDR Den community.
 # When All Things Went Together
 
 # Present and Future
