@@ -28,7 +28,9 @@ I came across that issue at about February 2025 when I switched from debian 12 b
 rhjdvsgsgks and Lassebq later came back to the Iris issue, and Lassebq once wrongly used tev's GLFW fork. It wouldn't work, since color management support wouldn't be supported if not enabled explicitly in that fork.
 
 ## 6. SpecialK and RenoDX
-Let's leave GLFW things and take a look at RenoDX and HDR Den community.
+Let's leave GLFW things and take a look at RenoDX and HDR Den community. [XgarhontX](https://github.com/XgarhontX) is an active mod developer in RenoDX and HDR Den community, who have made several HDR mods for Windows games using RenoDX, including Minecraft Bedrock. In late September 2025, he released [HDR Mod w/ SpecialK For Minecraft Java](https://discord.com/channels/1408098019194310818/1420915310004797491/1421570521748865054), which utilized various tools like SpecialK and RenoDX to achieve creation of an HDR window and buffer upgrade, which were obviously requirements for HDR output. He also made patches to shaderpacks to let them not clamp to [0,1] and do HDR instead of SDR tonemaps. The mod was getting more complete during October to December, but it had many drawbacks despite being feature-complete.
+ - Of course you probably cannot inject uniforms to shaders by these tools, so manual non-realtime brightness adjustment was a hard requirement. 
+ - Also these tools heavily depends on Windows, so running this mod on Linux or macOS was almost impossible.
 # When All Things Went Together
 
 # Present and Future
