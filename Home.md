@@ -1,5 +1,5 @@
 # General Information
-- [History of HDR output in Minecraft](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/History-of-HDR-output-in-Minecraft)
+- [History of HDR Output in Minecraft and My HDR Mod](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/History-of-HDR-output-in-Minecraft-and-My-HDR-Mod)
 - General structure of my HDR Mod
 # For Shader Pack Devs
 Contains what is expected from an HDR shaderpack for this mod.
