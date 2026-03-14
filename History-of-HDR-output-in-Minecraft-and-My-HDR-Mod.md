@@ -50,3 +50,8 @@ Another day passed and I came to fix some bugs about lib loading and macro defin
 
 Between v0.3.0 and v1.0.0 I fixed various bugs and added some new features, and then started backporting the mod to 1.21.10, 1.21.1, and 1.20.1. In v1.1.0 I added macOS support. And that's all of my HDR Mod and the HDR output in Minecraft.
 # 7. Present and Future
+Mojang [announced the switch to Vulkan](https://www.minecraft.net/zh-hans/article/another-step-towards-vibrant-visuals-for-java-edition) on 18th February. Surely HDR output in Vulkan will be easier, and IMS plans to make HDR output a requirement in Aperture, the successor of Iris. So my HDR Mod may only live for months and be dead when Mojang switched to Vulkan.
+
+Nevertheless I'm planning to add even more features and port the mod to even more versions. Currently one huge feature missing is Replay Mod HDR videos import, and no Optifine compat is implemented yet. 
+
+Hopefully we can enjoy HDR output from now on.
