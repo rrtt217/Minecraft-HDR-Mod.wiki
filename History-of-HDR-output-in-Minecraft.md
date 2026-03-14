@@ -34,6 +34,7 @@ Let's leave GLFW things and take a look at RenoDX and HDR Den community. [Xgarho
  - It was pretty hard to install and tended to cause bugs.
 
 Later in January 2026 he [mirrored the thread to shaderLabs](https://discord.com/channels/237199950235041794/1462012990181212220/1462012993863811219), where he could get more shaderpack support and feedback. That was when I learned about the project. I was interested in the project because he provided nice tonemaps, but it was only for Windows and hard to fit into my setup. Nevertheless I shared something about my Linux HDR setup (only 8bit) and Tev GLFW things. XgarhontX (DabVeed on Discord) surprisingly replied and somehow get me motivated to achieve high bit depth window and Windows support by Tev GLFW. That was when all things went together.
+
 # 7. When All Things Went Together
 Eariler I created a Minecraft mod project simply called `hdr_mod` with class name `xyz.rrtt217.HDRMod` by [Architectury Template](https://generate.architectury.dev/), taking it as random attempts to achieve HDR output in Minecraft, just like the previous vibe-coded one (also in same folder called `what-is-the-mod`). Just on 7th February 2026 I put Tev GLFW and buffer upgrade together, and switched to Windows for a while to confirm the backbuffer and main target color buffer were all properly upgraded by my mixins and GLFW hints, when I also found a bug that stopped Windows Intel from activating HDR properly ([Tev#410](https://github.com/Tom94/tev/issues/410)) and found a workaround by using Mesa D3D12.
 
@@ -48,4 +49,4 @@ Another day passed and I came to fix some bugs about lib loading and macro defin
 0.2.0 was a rename update, and I was preparing for HDR screenshot after that. On 15th February I finished HDR screenshot with a pure-java lib called pngj, which was supposed to be fast and capable to write cICP and released v0.3.0. The HDR screenshot system was seperate from vanilla, because vanilla NativeImage could not handle 16bpc PNGs. I also put my mod on Modrinth, though the review passed after v1.0.0 release.
 
 Between v0.3.0 and v1.0.0 I fixed various bugs and added some new features, and then started backporting the mod to 1.21.10, 1.21.1, and 1.20.1. In v1.1.0 I added macOS support. And that's all of my HDR Mod and the HDR output in Minecraft.
-# Present and Future
+# 8. Present and Future
