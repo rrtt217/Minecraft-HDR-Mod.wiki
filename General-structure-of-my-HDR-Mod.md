@@ -1,0 +1,1 @@
+This document targets at v2.0.0, after `ColorTransformRenderer` refactor.
