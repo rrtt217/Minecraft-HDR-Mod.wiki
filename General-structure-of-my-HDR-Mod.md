@@ -63,3 +63,11 @@ The typical way to use this class is:
 #### `ColorTransformUBO`
    Utility class for UBO creation. Do not exist in 1.21.1/1.20.1. Do not directly use.
 ### DXGI Interop State Management
+#### `DXGIStateManager`
+Maintains the state of the GL-DX interop texture in GL side. Regenerate FBO if the interop texture has been recreated on DX side (typically, window resize).
+Use returned value of `replaceFbo(0)` if you want to write to default FBO 0 so that the content will be drawn to the interop texture. However it is not recommended to directly draw to default FBO; draw to Minecraft main render target instead.
+#### `DXGISwapchainCache`
+GLFW data cache to keep compatibility with Ixeris.
+### Screenshot
+#### `PngjHDRScreenshot`
+Grab screenshot using PNGJ, a pure java library for PNG encoding, which is JiJed in the mod.
