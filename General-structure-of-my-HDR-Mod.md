@@ -1,6 +1,6 @@
 This document targets at v2.0.0, after `ColorTransformRenderer` refactor.
-
-For now, please check out [Deepwiki](https://deepwiki.com/rrtt217/Minecraft-HDR-Mod). Expect minor mistakes.
+https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/General-structure-of-my-HDR-Mod/_edit
+This page is incomplete; please check out [Deepwiki](https://deepwiki.com/rrtt217/Minecraft-HDR-Mod). Expect minor mistakes.
 
 Note that currently there are no APIs for other mods; this might be done in future release (v3.0.0?). So it might be hard for you if your mods want to utilize HDR Mod features. 
 
