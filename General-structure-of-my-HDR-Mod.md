@@ -80,5 +80,19 @@ The main function is `grab()`, with a similar signature to Vanilla screenshot gr
 
 where `string` is optional.
 
+In 2.2.0 we moved the "FrameBuffer Download" part to a separate function called `takeScreenshot()` so that we can offload file-related operations to `Util.ioPool().execute` like vanilla screenshot, and add an optional `float i` as nearest neighbour downscale factor.
 The process of screenshot creation is:
-- 
+- In `takeScreenshot`, use `ScreenshotColorTransformRenderer` to transform colour to BT.2100 PQ, and use ` RenderSystem.getDevice().createCommandEncoder().copyTextureToBuffer()` to save the data in a ShortBuffer;
+- Initialize image parameters (width, height, bit per channel, compression level and iCCP block);
+- Write image data to PNG;
+- close the PNG and send a message in log and chat.
+
+## Mixins
+### Mixin Plugin
+The mixin plugin does two things:
+- Extract the GLFW library and let LWJGL load it. This is early enough, and basically no mod will load GLFW classes before a mixin plugin;
+- Control whether certain mixins should be applied.
+### RenderSystem Creation
+In `MixinRenderSystem`. 
+We call `SetupBeforeGLFWInit.setup()` to disable (Neo)Forge early window, and set Wayland Color Management init hint.
+### Window Creation
