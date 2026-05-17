@@ -1,4 +1,4 @@
-This document targets at v2.0.0, after `ColorTransformRenderer` refactor.
+This document targets at >= v2.0.0, after `ColorTransformRenderer` refactor.
 
 This page is incomplete; please check out [Deepwiki](https://deepwiki.com/rrtt217/Minecraft-HDR-Mod). Expect minor mistakes.
 
@@ -108,14 +108,14 @@ The process of screenshot creation is:
 ### RenderSystem Creation
 
 In `MixinRenderSystem`.
-We call `SetupBeforeGLFWInit.setup()` to disable (Neo)Forge early window, and set the Wayland Color Management init hint.
+We call `SetupBeforeGLFWInit.setup()` to disable (Neo)Forge early window, set the Wayland Color Management init hint, and (**>=2.2.0**) set Windows No Preedit Management init hint (which fixes IME composition window on Windows).
 
 ### Window Creation
 
 In `MixinWindow`, priority 1010. We intercept the `Window` constructor at two points:
 - After `glfwDefaultWindowHints()` (`@Inject`): `hdr_mod$16BitWindowHint` sets GLFW window hints for HDR — 16‑bit RGBA framebuffer (or 10‑bit UNORM as an Intel Windows workaround). Depending on the detected platform (Nvidia, Intel, X11, Wayland, Win32), it enables either the floating-point pixel buffer or the GL-DX interop path.
 - At constructor `RETURN` (`@Inject`): `hdr_mod$setupWindowData` logs the buffer bit depth, SDR white level, max/min luminance, primaries, and transfer function of the newly created window, for diagnostics.
-- Additionally, a `@Redirect` on `glfwGetPlatform()` in `setIcon` — `hdr_mod$bypassWaylandCheckOnSetIcon` — returns `GLFW_PLATFORM_X11` when on Wayland to prevent a crash during icon setting (since the mod's custom GLFW reports a platform string that vanilla code does not expect).
+- (2.2.0+) Additionally, a `@Redirect` on `glfwGetPlatform()` in `setIcon` — `hdr_mod$bypassWaylandCheckOnSetIcon` — returns `GLFW_PLATFORM_X11` when on Wayland to allow Minecraft to use GLFW functions to set window icon, which we already support in out forked GLFW. 
 
 ### Main Target
 
@@ -150,7 +150,7 @@ A `@ModifyVariable` at `_glBindFramebuffer HEAD`: `hdr_mod$useDxgiPbo` replaces 
 ### Minecraft (Preload Shaders)
 
 In `MixinMinecraft` → `Minecraft`.
-After `preloadUiShader` in the constructor (`@Inject`): `hdr_mod$preloadBeforeBlitShader` precompiles the HDR color transform shader pipeline (`ColorTransformRenderer.COLOR_TRANSFORM`). It loads the shader source from vanilla pack resources with a fallback to the mod's JAR for the `hdr_mod:color_transform` shader. This avoids runtime stutter during the first color transform pass.
+After `preloadUiShader` in the constructor (`@Inject`): `hdr_mod$preloadBeforeBlitShader` precompiles the HDR color transform shader pipeline (`ColorTransformRenderer.COLOR_TRANSFORM`). It loads the shader source from vanilla pack resources with a fallback to the mod's JAR for the `hdr_mod:color_transform` shader. This is necessary because Minecraft `ResourceManager` is not ready when the window just creates.
 
 ### Keyboard Handler (Input & IME)
 
@@ -210,8 +210,10 @@ Each reads from GLFW color management (or config overrides) and supports replay 
 `@Inject` inside `createStandardEnvironmentDefines`: adds GLSL preprocessor defines to all Iris shaders:
 - `HDR_MOD_INSTALLED` (always defined)
 - `HDR_ENABLED` (when HDR is active)
-- `CURRENT_PRIMARIES` and `CURRENT_TRANSFER_FUNCTION` (auto‑detected or config‑driven)
-- All `PRIMARIES_*` and `TRANSFER_FUNCTION_*` constants by ID
+- (Deprecated and removed in 26.1) `CURRENT_PRIMARIES` and `CURRENT_TRANSFER_FUNCTION` (auto‑detected or config‑driven)
+- (Deprecated and removed in 26.1) All `PRIMARIES_*` and `TRANSFER_FUNCTION_*` constants by ID
+
+The removal of the latter two is because display primaries and transfer functions has been transparent to shaderpacks ever since 0.1.0 when we introduces the current pipeline.
 
 Shader packs can use these within `#if HDR_MOD_INSTALLED` blocks to access display metadata.
 
