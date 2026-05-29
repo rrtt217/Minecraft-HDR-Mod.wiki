@@ -6,7 +6,8 @@
 ***
 
 ## 0a. 16-bit Float
-- Your final color texture must be upgraded from 8-bit unorm to 16-bit float.
+- Your final color texture must be upgraded from 8-bit unorm (aka RGBA8) to 16-bit float (aka. RGBA16F).
+   - 8bpc UNORM simply cannot contain values > 1, and R11F_G11F_B10F/RGB9E5 cannot store negative values (we use negative values to express WCG colors) 
 
 ***
 
