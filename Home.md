@@ -2,7 +2,7 @@
 - [History of HDR Output in Minecraft and My HDR Mod](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/History-of-HDR-output-in-Minecraft-and-My-HDR-Mod)
 - [General structure of my HDR Mod](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/General-structure-of-my-HDR-Mod)
 # User Tutorial
-- [Basic Usage]()
+- [Basic Usage](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/Basic-Usage)
 - [Debugging]()
 - [Replay Mod HDR Video Export]()
 # Shader Pack Development Documentation
