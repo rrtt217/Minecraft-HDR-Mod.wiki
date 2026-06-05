@@ -35,3 +35,8 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 
 ### [Euphoria Patches](https://www.euphoriapatches.com/)
 Manual Patching (requires slight coding knowledge) https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
+
+# Others
+https://docs.google.com/spreadsheets/d/1WgOqKED2FxC11-2oyW4aBIyl8tAHo-8WJ7JPxhYAO2Q/edit?usp=sharing
+- A spreadsheet containing older modifications to other shaderpacks.
+- Done in bulk and generic, they are serviceable, but may stray from SDR look.
