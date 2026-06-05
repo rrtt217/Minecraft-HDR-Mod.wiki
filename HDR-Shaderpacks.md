@@ -37,7 +37,7 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 | [![2026-06-05-11-36-16-hdr-183618.png](https://i.postimg.cc/8CkxCzxG/2026-06-05-11-36-16-hdr-183618.png)](https://postimg.cc/rDbfnM8Z) | [![2026-06-05-11-35-46-hdr-183547.png](https://i.postimg.cc/CxsWYqr5/2026-06-05-11-35-46-hdr-183547.png)](https://postimg.cc/184WrfQ1) |
 
 ### Euphoria Patches
-Manual Patching (requires slight coding knowledge) 
+- Since no repo is available, and the shaderpack is generated on launch, it requires manual patching (slight coding knowledge needed).
 - https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
 
 # Others
