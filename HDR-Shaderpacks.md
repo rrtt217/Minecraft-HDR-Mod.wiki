@@ -9,6 +9,9 @@ These are tested, where tonemap extension is respectful to SDR, and all post FX 
 > Comparison pictures are 1000 nits peak @ 203 nits paper white.<br>
 > (If Windows, use a Chromium based browser, and set [30 in Windows "HDR/SDR brightness balance" slider](https://www.youtube.com/watch?v=J9dRP5xF-Ss) for 200 nits paper white.)
 
+> [!TIP]
+> If pics not loading, click on them to open the image hosting site.
+
 ***
 
 # Photon
