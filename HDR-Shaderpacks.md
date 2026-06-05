@@ -9,9 +9,6 @@ These are tested, where tonemap extension is respectful to SDR, and all post FX 
 > Comparison pictures are 1000 nits peak @ 203 nits paper white.<br>
 > (If Windows, use a Chromium based browser, and set [30 in Windows "HDR/SDR brightness balance" slider](https://www.youtube.com/watch?v=J9dRP5xF-Ss) for 200 nits paper white.)
 
-> [!TIP]
-> If pics are not loading, click on them to open the image hosting site.
-
 ***
 
 # Photon
@@ -23,7 +20,7 @@ Original Repo: https://github.com/sixthsurge/photon
 
 | SDR (Lottes) | HDR (Lottes, Reinhard Shoulder Replacement) |
 | :---: | :---: |
-| [![2026-06-02-23-33-10-hdr-063311.png](https://i.postimg.cc/d0YHs4T6/2026-06-02-23-33-10-hdr-063311.png)](https://postimg.cc/qN1XQcw6) | [![2026-06-02-23-32-59-hdr-063301.png](https://i.postimg.cc/5tV74nF3/2026-06-02-23-32-59-hdr-063301.png)](https://postimg.cc/Wd56Sm8F) |
+| <img alt="2026-06-02_23 33 10_hdr 063311_-2" src="https://github.com/user-attachments/assets/c576aa73-13f8-415c-915b-e5f9edbae1a1" /> | <img alt="2026-06-02_23 32 59_hdr 063301_-2" src="https://github.com/user-attachments/assets/5540069a-e9f9-4bf8-b87e-81f3967d7a16" /> |
 
 # Complementary
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
@@ -34,7 +31,7 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 
 | SDR (Lottes, High Passed, Path to White) | HDR (Lottes, Reinhard Shoulder Replacement, High Passed, Reduced Path to White) |
 | :---: | :---: |
-| [![2026-06-05-11-36-16-hdr-183618.png](https://i.postimg.cc/8CkxCzxG/2026-06-05-11-36-16-hdr-183618.png)](https://postimg.cc/rDbfnM8Z) | [![2026-06-05-11-35-46-hdr-183547.png](https://i.postimg.cc/CxsWYqr5/2026-06-05-11-35-46-hdr-183547.png)](https://postimg.cc/184WrfQ1) |
+| <img alt="2026-06-05_11 36 16_hdr 183618_-2" src="https://github.com/user-attachments/assets/6827b74e-9ff2-44ff-bc51-15cc4ba3da42" /> | <img alt="2026-06-05_11 35 46_hdr 183547_-2" src="https://github.com/user-attachments/assets/e9eb3be9-9866-4517-8d30-daa239e45574" /> |
 
 ### Euphoria Patches
 - Since no repo is available, and the shaderpack is generated on launch, it requires manual patching (slight coding knowledge needed).
