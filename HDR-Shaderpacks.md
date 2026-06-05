@@ -20,7 +20,7 @@ Original Repo: https://github.com/sixthsurge/photon
 
 | SDR (Lottes) | HDR (Lottes, Reinhard Shoulder Replace) |
 | :---: | :---: |
-| [![2026-06-02-23-33-10-hdr-063311.png](https://i.postimg.cc/d0YHs4T6/2026-06-02-23-33-10-hdr-063311.png)](https://postimg.cc/qN1XQcw6) | [![2026-06-02-23-32-59-hdr-063301.png](https://i.postimg.cc/5tV74nF3/2026-06-02-23-32-59-hdr-063301.png)](https://postimg.cc/Wd56Sm8F) |
+| [![2026-06-02-23-33-10-hdr-063311.png](https://i.postimg.cc/d0YHs4T6/2026-06-02-23-33-10-hdr-063311.png)](https://postimg.cc/qN1XQcw6) |  |
 
 # Complementary
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
