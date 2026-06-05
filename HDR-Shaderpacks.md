@@ -32,3 +32,6 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 | SDR (Lottes, High Passed, Forced Path to White) | HDR (Lottes, Reinhard Replaced Shoulder, High Passed, Forced Path to White) |
 | :---: | :---: |
 | [![2026-06-05-11-36-16-hdr-183618.png](https://i.postimg.cc/8CkxCzxG/2026-06-05-11-36-16-hdr-183618.png)](https://postimg.cc/rDbfnM8Z) | [![2026-06-05-11-35-46-hdr-183547.png](https://i.postimg.cc/CxsWYqr5/2026-06-05-11-35-46-hdr-183547.png)](https://postimg.cc/184WrfQ1) |
+
+### [Euphoria Patches](https://www.euphoriapatches.com/)
+Manual Patching (requires slight coding knowledge) https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
