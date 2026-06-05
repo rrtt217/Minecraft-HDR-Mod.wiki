@@ -32,7 +32,7 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 | :---: | :---: | :---: |
 | [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional SDR user color grading that can't be 100% preserved for HDR. |
 
-| SDR (Lottes, High Passed, Forced Path to White) | HDR (Lottes, Reinhard Shoulder Replacement, High Passed, Reduced Path to White) |
+| SDR (Lottes, High Passed, Path to White) | HDR (Lottes, Reinhard Shoulder Replacement, High Passed, Reduced Path to White) |
 | :---: | :---: |
 | [![2026-06-05-11-36-16-hdr-183618.png](https://i.postimg.cc/8CkxCzxG/2026-06-05-11-36-16-hdr-183618.png)](https://postimg.cc/rDbfnM8Z) | [![2026-06-05-11-35-46-hdr-183547.png](https://i.postimg.cc/CxsWYqr5/2026-06-05-11-35-46-hdr-183547.png)](https://postimg.cc/184WrfQ1) |
 
