@@ -13,16 +13,22 @@ These are tested, where tonemap extension is respectful to SDR, and all post FX 
 
 # Photon
 Original Repo: https://github.com/sixthsurge/photon
+
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :---: |
 | [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is optional SDR HSL user color grading that can't be 100% preserved for HDR. |
 
-| SDR (Lottes) | HDR (Lottes Extended via Reinhard shoulder replacement) |
+| SDR (Lottes) | HDR (Lottes, Reinhard Shoulder Replace) |
 | :---: | :---: |
 | [![2026-06-02-23-33-10-hdr-063311.png](https://i.postimg.cc/d0YHs4T6/2026-06-02-23-33-10-hdr-063311.png)](https://postimg.cc/qN1XQcw6) | [![2026-06-02-23-32-59-hdr-063301.png](https://i.postimg.cc/5tV74nF3/2026-06-02-23-32-59-hdr-063301.png)](https://postimg.cc/Wd56Sm8F) |
 
 # Complementary
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
+
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :---: |
 | [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there are optional SDR user color grading that can't be 100% preserved for HDR. |
+
+| SDR (Lottes, High Passed, Forced Path to White) | HDR (Lottes, Reinhard Shoulder Replace, High Passed, Forced Path to White) |
+| :---: | :---: |
+| [![2026-06-05-11-36-16-hdr-183618.png](https://i.postimg.cc/8CkxCzxG/2026-06-05-11-36-16-hdr-183618.png)](https://postimg.cc/rDbfnM8Z) | [![2026-06-05-11-35-46-hdr-183547.png](https://i.postimg.cc/CxsWYqr5/2026-06-05-11-35-46-hdr-183547.png)](https://postimg.cc/184WrfQ1) |
