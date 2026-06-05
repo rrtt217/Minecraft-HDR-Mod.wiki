@@ -1,14 +1,21 @@
 # Intro
 Below are shaderpacks ready for HDR output out of the box using values from HDRMod config menu.<br>
 These are tested, where tonemap extension is respectful to SDR, and all post FX are made to support HDR values.<br>
+
 > [!IMPORTANT]
+> Wide Color Gamut (or not) doesn't require any HDRMod config changes.
+
+> [!WARNING]
 > Comparison pictures are 1000 nits peak @ 203 nits paper white.<br>
-> (If Windows, use a Chromium based browser, and set [30 in Windows "HDR/SDR brightness balance" slider](https://www.youtube.com/watch?v=J9dRP5xF-Ss) for 200 nits paper white.)<br>
+> (If Windows, use a Chromium based browser, and set [30 in Windows "HDR/SDR brightness balance" slider](https://www.youtube.com/watch?v=J9dRP5xF-Ss) for 200 nits paper white.)
+
 ***
-# [Photon](https://github.com/sixthsurge/photon)
+
+# Photon
+Original Repo: https://github.com/sixthsurge/photon
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :---: |
-| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ | After tonemap, there is LDR HSL user color grading that can't be 100% preserved for HDR. |
+| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is LDR HSL user color grading that can't be 100% preserved for HDR. |
 
 | SDR (Lottes) | HDR (Lottes) |
 | :---: | :---: |
