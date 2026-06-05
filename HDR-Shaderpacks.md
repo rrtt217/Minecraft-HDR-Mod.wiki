@@ -25,4 +25,4 @@ Original Repo: https://github.com/sixthsurge/photon
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :---: |
-| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there are optional SDR user color grading that can't be 100% preserved for HDR. |
+| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there are optional SDR user color grading that can't be 100% preserved for HDR. |
