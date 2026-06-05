@@ -27,7 +27,7 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :---: |
-| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there are optional SDR user color grading that can't be 100% preserved for HDR. |
+| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional SDR user color grading that can't be 100% preserved for HDR. |
 
 | SDR (Lottes, High Passed, Forced Path to White) | HDR (Lottes, Reinhard Replaced Shoulder, High Passed, Forced Path to White) |
 | :---: | :---: |
