@@ -16,9 +16,9 @@ Original Repo: https://github.com/sixthsurge/photon
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is optional SDR HSL user color grading that can't be 100% preserved for HDR. |
+| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is optional SDR HSL user color grading that can't be 100% preserved. |
 
-| SDR (Lottes) | HDR (Lottes, Reinhard Shoulder Replacement) |
+| SDR<br>(Lottes) | HDR<br>(Lottes, Reinhard Shoulder Replacement) |
 | :---: | :---: |
 | <img alt="2026-06-02_23 33 10_hdr 063311_-2" src="https://github.com/user-attachments/assets/c576aa73-13f8-415c-915b-e5f9edbae1a1" /> | <img alt="2026-06-02_23 32 59_hdr 063301_-2" src="https://github.com/user-attachments/assets/5540069a-e9f9-4bf8-b87e-81f3967d7a16" /> |
 
@@ -27,15 +27,26 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | - After tonemap, there is optional SDR user color grading that can't be 100% preserved for HDR.<br>- Removed power from IPBR emission curve for more linearity. |
+| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | - After tonemap, there is optional SDR user color grading that can't be 100% preserved.<br>- Removed power from IPBR emission curve for more linearity. |
 
-| SDR (Lottes, High Passed, Path to White) | HDR (Lottes, Reinhard Shoulder Replacement, High Passed, Reduced Path to White) |
+| SDR<br>(Lottes, High Passed, Path to White) | HDR<br>(Lottes, Reinhard Shoulder Replacement, High Passed, Reduced Path to White) |
 | :---: | :---: |
 | <img alt="2026-06-05_11 36 16_hdr 183618_-2" src="https://github.com/user-attachments/assets/6827b74e-9ff2-44ff-bc51-15cc4ba3da42" /> | <img alt="2026-06-05_11 35 46_hdr 183547_-2" src="https://github.com/user-attachments/assets/e9eb3be9-9866-4517-8d30-daa239e45574" /> |
 
 ### Euphoria Patches
 - Since no repo is available, and the shaderpack is generated on launch, it requires manual patching (slight coding knowledge needed).
 - https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
+
+# Bliss
+Original Repo: https://github.com/X0nk/Bliss-Shader
+
+| Download | Wide Color Gamut | Notices |
+| :---: | :---: | :--- |
+| [Forked Repo](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
+
+| SDR<br>(AgX Minimal, Corrected w/ ASC CDL) | HDR<br>(AgX Minimal, NeuTwo Shoulder Replacement, Corrected w/ ASC CDL) |
+| :---: | :---: |
+| <img alt="2026-06-05_21 18 54_sdr 041855_" src="https://github.com/user-attachments/assets/6a9cdb12-760c-486a-af28-066228fa75e8" /> | <img alt="2026-06-05_22 45 24_hdr 054526_" src="https://github.com/user-attachments/assets/b5f28231-f714-4716-85f8-a557f5522992" /> |
 
 # Others
 https://docs.google.com/spreadsheets/d/1WgOqKED2FxC11-2oyW4aBIyl8tAHo-8WJ7JPxhYAO2Q/edit?usp=sharing
