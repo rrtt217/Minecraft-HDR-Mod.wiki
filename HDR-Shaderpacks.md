@@ -16,7 +16,7 @@ Original Repo: https://github.com/sixthsurge/photon
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is optional SDR HSL user color grading that can't be 100% preserved. |
+| [Forked Repo](https://github.com/rrtt217/photon/tree/hdr-clean)<br>(Click green `<> Code`, download zip, & extract.) | ✅ BT2020 | After tonemap, there is optional SDR HSL user color grading that can't be 100% preserved. |
 
 | SDR | HDR |
 | :---: | :---: |
@@ -30,7 +30,7 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | - After tonemap, there is optional SDR user color grading that can't be 100% preserved.<br>- Removed power from IPBR emission curve for more linearity. |
+| [Forked Repo](https://github.com/XgarhontX/ComplementaryReimagined-hdr/tree/hdr-clean)<br>(Click green `<> Code`, download zip, & extract.) | ❌ BT709 | - After tonemap, there is optional SDR user color grading that can't be 100% preserved.<br>- Removed power from IPBR emission curve for more linearity. |
 
 | SDR | HDR |
 | :---: | :---: |
@@ -48,7 +48,7 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
+| [Forked Repo](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)<br>(Click green `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
 
 | SDR | HDR |
 | :---: | :---: |
