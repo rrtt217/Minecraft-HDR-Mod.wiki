@@ -55,8 +55,8 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 
 | SDR | HDR |
 | :---: | :---: |
-| AgX Minimal, Corrected w/ ASC CDL | AgX Minimal, NeuTwo Shoulder Replacement, Corrected w/ ASC CDL |
-| <img alt="2026-06-05_21 18 54_sdr 041855_" src="https://github.com/user-attachments/assets/6a9cdb12-760c-486a-af28-066228fa75e8" /> | <img alt="2026-06-05_22 45 24_hdr 054526_" src="https://github.com/user-attachments/assets/b5f28231-f714-4716-85f8-a557f5522992" /> |
+| AgX Minimal, Saturation Boost by ASC CDL | AgX Curves Only, NeuTwo Shoulder Replacement, Saturation Boost by ASC CDL |
+| <img alt="2026-06-06_00 30 37_sdr 073038_" src="https://github.com/user-attachments/assets/0f70a2bd-32a4-4088-ba13-9780e0cc3779" /> | <img alt="2026-06-06_00 30 21_hdr 073023_" src="https://github.com/user-attachments/assets/01bbfb8b-dc67-4554-a929-7699a6154361" /> | 
 
 ***
 
