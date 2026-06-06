@@ -23,6 +23,8 @@ Original Repo: https://github.com/sixthsurge/photon
 | Lottes | Lottes, Reinhard Shoulder Replacement |
 | <img alt="2026-06-02_23 33 10_hdr 063311_-2" src="https://github.com/user-attachments/assets/c576aa73-13f8-415c-915b-e5f9edbae1a1" /> | <img alt="2026-06-02_23 32 59_hdr 063301_-2" src="https://github.com/user-attachments/assets/5540069a-e9f9-4bf8-b87e-81f3967d7a16" /> |
 
+***
+
 # Complementary
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
 
@@ -39,6 +41,8 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 - Since no repo is available, and the shaderpack is generated on launch, it requires manual patching (slight coding knowledge needed).
 - https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
 
+***
+
 # Bliss
 Original Repo: https://github.com/X0nk/Bliss-Shader
 
@@ -50,6 +54,8 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 | :---: | :---: |
 | AgX Minimal, Corrected w/ ASC CDL | AgX Minimal, NeuTwo Shoulder Replacement, Corrected w/ ASC CDL |
 | <img alt="2026-06-05_21 18 54_sdr 041855_" src="https://github.com/user-attachments/assets/6a9cdb12-760c-486a-af28-066228fa75e8" /> | <img alt="2026-06-05_22 45 24_hdr 054526_" src="https://github.com/user-attachments/assets/b5f28231-f714-4716-85f8-a557f5522992" /> |
+
+***
 
 # Others
 https://docs.google.com/spreadsheets/d/1WgOqKED2FxC11-2oyW4aBIyl8tAHo-8WJ7JPxhYAO2Q/edit?usp=sharing
