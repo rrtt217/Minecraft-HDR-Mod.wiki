@@ -44,7 +44,7 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 | :---: | :---: | :--- |
 | [Forked Repo](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)<br>(Click `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
 
-| SDR<br>(AgX Minimal, Corrected w/ ASC CDL) | HDR<br>(AgX Minimal, NeuTwo Shoulder Replacement, Corrected w/ ASC CDL) |
+| SDR<br>(AgX Minimal Color Space Change, Corrected w/ ASC CDL) | HDR<br>(AgX Minimal Color Space Change, NeuTwo Shoulder Replacement, Corrected w/ ASC CDL) |
 | :---: | :---: |
 | <img alt="2026-06-05_21 18 54_sdr 041855_" src="https://github.com/user-attachments/assets/6a9cdb12-760c-486a-af28-066228fa75e8" /> | <img alt="2026-06-05_22 45 24_hdr 054526_" src="https://github.com/user-attachments/assets/b5f28231-f714-4716-85f8-a557f5522992" /> |
 
