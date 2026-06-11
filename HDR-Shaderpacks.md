@@ -51,7 +51,7 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
-| [Forked Repo (Stable branch)](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)[Forked Repo (Unstable branch)](https://github.com/rrtt217/Bliss-Shader/tree/hdr)<br>(Click green `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
+| [Forked Repo (Stable branch)](https://github.com/XgarhontX/Bliss-Shader-hdr/tree/hdr-clean)<br>[Forked Repo (Unstable branch)](https://github.com/rrtt217/Bliss-Shader/tree/hdr)<br>(Click green `<> Code`, download zip, & extract.) | ❌ BT709 | After tonemap, there is optional luma curves and saturation crosstalk that can't be 100% preserved. |
 
 | SDR | HDR |
 | :---: | :---: |
