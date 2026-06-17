@@ -5,4 +5,4 @@ For users with CPU architecture other than Windows/Linux x64 and macOS x64/arm64
 ## First Start
 For Fabric users, HDR mod should take effect in the first launch. For (Neo)Forge users, the game will crash on the first launch to do some settings, the following launches should be successful.
 
-To judge 
+If the Mojang logo turns to light pink to red instead of full white in vanilla, it means that HDR Mod is probably working correctly. You can then put supported shaderpacks in shaderpacks/ folder and load them to activate actual HDR.
