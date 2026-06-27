@@ -58,6 +58,17 @@ Original Repo: https://github.com/X0nk/Bliss-Shader
 | AgX Minimal, Saturation Boost by ASC CDL | AgX Curves Only, NeuTwo Shoulder Replacement, Saturation Boost by ASC CDL |
 | <img alt="2026-06-06_00 51 25_hdr 075127_" src="https://github.com/user-attachments/assets/398a188e-307d-40e6-afeb-60ef945bd6ee" /> | <img alt="2026-06-06_00 52 40_hdr 075242_" src="https://github.com/user-attachments/assets/662ae0f4-4b3c-4244-9834-f52b3052fac6" /> |
 
+***
+
+### ARTShade
+Original Download: https://modrinth.com/shader/artshade/versions
+- Officially included, though requires turning it on in shaderpack settings.
+
+***
+
+### IterationRP
+Original Download: https://afdian.com/a/tahnass
+- Has HDR support out by dev.
 
 ***
 
