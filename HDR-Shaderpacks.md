@@ -68,7 +68,7 @@ Original Download: https://modrinth.com/shader/artshade/versions
 
 ### IterationRP
 Original Download: https://afdian.com/a/tahnass
-- Has HDR support out by dev.
+- Has HDR support by dev.
 
 ***
 
