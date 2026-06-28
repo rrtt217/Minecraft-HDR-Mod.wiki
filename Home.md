@@ -3,7 +3,7 @@
 - [General structure of my HDR Mod](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/General-structure-of-my-HDR-Mod)
 # User Tutorial
 - [Basic Usage](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/Basic-Usage)
-- [Debugging]()
+- [Debugging](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/Debugging)
 - [Replay Mod HDR Video Export]()
 # Shader Pack Development Documentation
 Contains what is expected from an HDR shaderpack for this mod.
