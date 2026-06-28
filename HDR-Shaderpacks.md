@@ -72,6 +72,12 @@ Original Download: https://afdian.com/a/tahnass
 
 ***
 
+### Revelation
+Original Download: https://github.com/HaringPro/Revelation
+- Has HDR support by dev.
+
+***
+
 # Others
 https://docs.google.com/spreadsheets/d/1WgOqKED2FxC11-2oyW4aBIyl8tAHo-8WJ7JPxhYAO2Q/edit?usp=sharing
 - A spreadsheet containing older modifications to other shaderpacks.
