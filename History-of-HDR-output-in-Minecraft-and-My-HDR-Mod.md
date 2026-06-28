@@ -48,7 +48,7 @@ It took me another day to implement the `before_blit` pass. The initial version 
 
 Another day passed, and I fixed some bugs related to library loading and macro definitions on Windows, releasing v0.1.1. That same day, someone was unable to start their game, and after many fixes, I discovered that I had been using the Debug profile instead of Release. The Debug libraries linked against a debug VCRuntime, which regular users lacked. I quickly fixed the bug and released v0.1.2.
 
-Version 0.2.0 was a rename update, and I began preparing for HDR screenshots after that. On 15th February, I implemented HDR screenshots using a pure‑Java library called `pngj`, which was fast and capable of writing cICP chunks, and released v0.3.0. The HDR screenshot system was separate from the vanilla one because `NativeImage` could not handle 16‑bit‑per‑channel PNGs. I also uploaded my mod to Modrinth, though the review only passed after the v1.0.0 release.
+Version 0.2.0 was a rename update, and I began preparing for HDR screenshots after that. On 15th February, I implemented HDR screenshots using a pure‑Java library called `pngj`, which was fast and capable of writing iCCP chunks, and released v0.3.0. The HDR screenshot system was separate from the vanilla one because `NativeImage` could not handle 16‑bit‑per‑channel PNGs. I also uploaded my mod to Modrinth, though the review only passed after the v1.0.0 release.
 
 Between v0.3.0 and v1.0.0, I fixed various bugs and added new features, then started backporting the mod to 1.21.10, 1.21.1, and 1.20.1. In v1.1.0, I added macOS support. And that, in essence, is the story of my HDR mod and HDR output in Minecraft.
 
