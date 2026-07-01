@@ -21,3 +21,4 @@ In order to properly implement HDR, HDR Mod need to upgrade the main render targ
 Generally:
 - Any custom targets that need to be a color attachment of vanilla `RenderPipelines` should have a format of `GpuFormat.RGBA16_FLOAT` instead of `GpuFormat.RGBA8_UNORM`, or you should not directly reuse render pipeline in vanilla `RenderPipelines`, instead you should manually create one explicitly set format to `GpuFormat.RGBA8_UNORM`;
 - Any custom render pipelines that intend to bind the above upgraded target as color attachments should have `ColorTargetState` with a format of `GpuFormat.RGBA16_FLOAT`. If you do not explicitly set format to `GpuFormat.RGBA8_UNORM` previously, nothing should be done.
+- A good practice is to separate the `RenderPipeline` with internal RGBA8 texture as target (manually specify RGBA8 format) and `RenderPipeline` with vanilla target (do not manually specify RGBA8 format).
