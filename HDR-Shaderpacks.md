@@ -3,7 +3,7 @@ Below are shaderpacks ready for HDR output out of the box using values from HDRM
 These are tested, where tonemap extension is respectful to SDR, and all post FX are made to support HDR values.<br>
 
 > [!IMPORTANT]
-> Wide Color Gamut (or not) doesn't require any HDRMod config changes.
+> Wide Color Gamut (or not) doesn't require any HDRMod or shader mod (Iris/Oculus) config changes.
 
 > [!WARNING]
 > Comparison pictures are 1000 nits peak @ 203 nits paper white.<br>
