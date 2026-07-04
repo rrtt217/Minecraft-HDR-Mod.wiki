@@ -13,7 +13,7 @@ In order to properly implement HDR, HDR Mod need to upgrade the main render targ
 - Upgraded `MainTarget` to `GpuFormat.RGBA16_FLOAT`;
 - Upgraded `entityOutlineTarget` in `LevelRenderer` to `GpuFormat.RGBA16_FLOAT`;
 - Upgraded `RenderTargetDescriptor` in `PostChain` to `GpuFormat.RGBA16_FLOAT`;
-- Upgraded "UI items atlas" texture in `GuiItemAtlas` to `GpuFormat.RGBA16_FLOAT`;
+- ~~Upgraded "UI items atlas" texture in `GuiItemAtlas` to `GpuFormat.RGBA16_FLOAT`~~;
 - Modified the format of `DEFAULT` `ColorTargetState` and one-element constructor of `ColorTargetState` aka `new ColorTargetState(final BlendFunction blendFunction)` to `GpuFormat.RGBA16_FLOAT`;
   - As a result, all render pipelines in vanilla `RenderPipelines` (except ANIMATE_SPRITE_* and LIGHTMAP, which I manually set to GpuFormat.RGBA8_UNORM) has been set to a `ColorTargetState` with a format of `GpuFormat.RGBA16_FLOAT`.
 
