@@ -13,8 +13,8 @@ Contains what is expected from an HDR shaderpack for this mod.
 - [光影开发者适配指南](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/%E5%85%89%E5%BD%B1%E5%BC%80%E5%8F%91%E8%80%85%E9%80%82%E9%85%8D%E6%8C%87%E5%8D%97)
 
 # Mod Developer Info
-- [How to Add Compatibility with HDR Mod In 26.2](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/How-to-Add-Compatibility-with-HDR-Mod-In-26.2)
-- [Mod API (After 2.5.0/3.2.0)](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/)
+- ~[How to Add Compatibility with HDR Mod In 26.2](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/How-to-Add-Compatibility-with-HDR-Mod-In-26.2)~
+- [Mod API (After 2.5.0/3.2.0)](https://github.com/rrtt217/Minecraft-HDR-Mod/wiki/Mod-API-(After-2.5.0-3.2.0))
 # Gallery
 - From adap, 1000 nits peak @ 203 nits paper white.
 ### photon
