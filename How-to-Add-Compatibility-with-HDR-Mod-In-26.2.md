@@ -16,6 +16,7 @@ In order to properly implement HDR, HDR Mod need to upgrade the main render targ
 - ~~Upgraded "UI items atlas" texture in `GuiItemAtlas` to `GpuFormat.RGBA16_FLOAT`~~;
 - Modified the format of `DEFAULT` `ColorTargetState` and one-element constructor of `ColorTargetState` aka `new ColorTargetState(final BlendFunction blendFunction)` to `GpuFormat.RGBA16_FLOAT`;
   - As a result, all render pipelines in vanilla `RenderPipelines` (except ANIMATE_SPRITE_* and LIGHTMAP, which I manually set to GpuFormat.RGBA8_UNORM) has been set to a `ColorTargetState` with a format of `GpuFormat.RGBA16_FLOAT`.
+  - This can be turned off in final 3.0.0 release.
 
 # What Should Be Done to Add Compatibility
 After 3.0.0-alpha2, HDR Mod will automatically recreate pipeline against matched format if its format of `ColorTargetState` does not match current attachment. So in most cases you don't need to do anything to keep compatibility. In rare cases, if you extends `RenderPipeline` to add some custom properties, compatibility may be broken. When this does happen please report.
