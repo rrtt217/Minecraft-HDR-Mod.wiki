@@ -1,0 +1,1 @@
+After HDR Mod 2.5.0/3.2.0 there's an API for HDR Mod.
