@@ -31,7 +31,7 @@ Original Repo: https://github.com/sixthsurge/photon
 # Complementary
 Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagined
 
-Note: this is r5.8. I'll port it to r5.9 soon.
+Note: Following is r5.8. I'll port it to r5.9 soon.
 
 | Download | Wide Color Gamut | Notices |
 | :---: | :---: | :--- |
