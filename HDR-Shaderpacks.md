@@ -43,6 +43,8 @@ Original Repo: https://github.com/ComplementaryDevelopment/ComplementaryReimagin
 ### Euphoria Patches
 - Since no repo is available, and the shaderpack is generated on launch, it requires manual patching (slight coding knowledge needed).
 - https://docs.google.com/document/d/1obuYnRTlaqUpiqBq2P6V-_eXvRaSgTB6qboJaC4Fojk/edit?tab=t.j2mj8mma5swv
+- The link provided now is based on r5.9/EP 1.10, so the git reset command will have to be changed:
+      `git reset --soft 7c784f3a3bfe5a997f1393ea036e4e2d9789f1be`
 
 ***
 
