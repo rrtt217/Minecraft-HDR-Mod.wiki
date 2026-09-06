@@ -1,3 +1,5 @@
+(STILL WIP, DO NOT TAKE THIS AS A REFERENCE)
+
 After HDR Mod 2.5.0/3.2.0 there's an API for HDR Mod located at `xyz/rrtt217/HDRMod/api`. It's not distributed as a separate package yet (skill issue?).
 
 ## General
